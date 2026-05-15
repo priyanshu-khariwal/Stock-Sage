@@ -23,18 +23,12 @@ StockSage is a comprehensive stock analysis platform with an intuitive web inter
 
 ## Installation
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Divy190905/StockSage.git
-   cd StockSage
-   ```
-
-2. Install dependencies:
+1. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Set up API keys:
+2. Set up API keys:
    - You'll need API keys for Groq and NewsAPI
    - Reddit API credentials if you want to use the Reddit sentiment analysis
 
